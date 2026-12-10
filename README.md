@@ -76,7 +76,7 @@ todomvc-qa/
 │   ├── test-plan.md
 │   ├── test-scenarios.md
 │   ├── test-execution-report.md
-│   └── bug-report-summary.md
+│   └── bug-report-summery.md
 │
 ├── manual-testing/
 │   ├── test-cases.xlm
@@ -106,8 +106,9 @@ todomvc-qa/
 **1. Clone the repository**
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd todomvc-qa
+https://github.com/divyajaiswal01/todomvc-qa-automation
+ https://todomvc.com/examples/react/dist/
+
 ```
 
 **2. Create a virtual environment**
