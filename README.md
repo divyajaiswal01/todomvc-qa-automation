@@ -202,6 +202,27 @@ The HTML report provides a readable test execution summary, while JUnit XML can 
 | Skipped | 0 |
 | Pass Percentage | 88.89% |
 
+## Test Execution Evidence
+
+### 1. Automated Test Execution
+
+The test suite was executed using Pytest and Playwright.
+
+![Test Execution](screenshots/test-execution.png)
+
+### 2. HTML Test Report
+
+An HTML report was generated using `pytest-html` to review test execution results.
+
+![HTML Test Report](screenshots/html-report.png)
+
+### 3. GitHub Actions – CI Execution
+
+The automation suite was also executed through GitHub Actions.
+
+![GitHub Actions](screenshots/github-actions.png)
+
+
 ### Defects Identified
 
 **BUG-001: Tasks disappear after page refresh**
