@@ -1,0 +1,15 @@
+Test Case ID,Module,Test Scenario,Preconditions,Steps,Expected Result,Actual Result,Status,Priority
+TC-001,Add Task,Add a valid task,Application opened,"Enter Buy milk; press Enter",Task is displayed,,,High
+TC-002,Add Task,Submit empty task,Application opened,"Press Enter in new task field",No task is created,,,Medium
+TC-003,Add Task,Submit whitespace task,Application opened,"Enter spaces; press Enter",No task is created,,,Medium
+TC-004,Edit Task,Edit an existing task,At least one task exists,"Double-click task; change text; press Enter",Updated text is displayed,,,High
+TC-005,Delete Task,Delete a task,At least one task exists,"Hover task; click delete control",Task is removed,,,High
+TC-006,Completion,Complete a task,At least one active task exists,"Select task checkbox",Task is marked completed,,,High
+TC-007,Completion,Reactivate a task,A completed task exists,"Uncheck task checkbox",Task is active again,,,Medium
+TC-008,Filter,Show active tasks,Active and completed tasks exist,"Select Active filter",Only active tasks are visible,,,High
+TC-009,Filter,Show completed tasks,Active and completed tasks exist,"Select Completed filter",Only completed tasks are visible,,,High
+TC-010,Filter,Show all tasks,Multiple tasks exist,"Select All filter",All tasks are visible,,,Medium
+TC-011,Bulk Action,Toggle all tasks,Multiple active tasks exist,"Select toggle-all checkbox",All tasks become completed,,,Medium
+TC-012,Bulk Action,Clear completed tasks,Completed and active tasks exist,"Click Clear completed",Completed tasks are removed; active tasks remain,,,High
+TC-013,Persistence,Tasks survive reload,At least one task exists,"Refresh browser",Task remains visible,,,High
+TC-014,Count,Remaining count updates,At least one task exists,"Complete one task",Remaining count decreases by one,,,Medium
