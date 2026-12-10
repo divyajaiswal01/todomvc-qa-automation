@@ -220,7 +220,7 @@ An HTML report was generated using `pytest-html` to review test execution result
 
 The automation suite was also executed through GitHub Actions.
 
-![GitHub Actions](screenshots/github actions.png)
+![GitHub Actions](screenshots/github-actions.png)
 
 
 ### Defects Identified
