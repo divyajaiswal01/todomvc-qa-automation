@@ -79,7 +79,7 @@ todomvc-qa/
 │   └── bug-report-summary.md
 │
 ├── manual-testing/
-│   ├── test-cases.xlsx
+│   ├── test-cases.xlm
 │   └── bug-reports/
 │       ├── BUG-001-task-persistence.md
 │       └── BUG-002-completed-status-persistence.md
