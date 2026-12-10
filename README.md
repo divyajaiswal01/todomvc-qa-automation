@@ -214,13 +214,13 @@ The test suite was executed using Pytest and Playwright.
 
 An HTML report was generated using `pytest-html` to review test execution results.
 
-![HTML Test Report](screenshots/html-report.png)
+![HTML Test Report](screenshots/html-reports.png)
 
 ### 3. GitHub Actions – CI Execution
 
 The automation suite was also executed through GitHub Actions.
 
-![GitHub Actions](screenshots/github-actions.png)
+![GitHub Actions](screenshots/github actions.png)
 
 
 ### Defects Identified
