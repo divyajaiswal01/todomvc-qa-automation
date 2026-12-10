@@ -106,8 +106,8 @@ todomvc-qa/
 **1. Clone the repository**
 
 ```powershell
-https://github.com/divyajaiswal01/todomvc-qa-automation
- https://todomvc.com/examples/react/dist/
+git clone https://github.com/divyajaiswal01/todomvc-qa-automation.git
+cd todomvc-qa-automation
 
 ```
 
